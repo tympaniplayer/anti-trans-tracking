@@ -1,0 +1,56 @@
+{
+  "id": 2163795,
+  "state": "TX",
+  "state_name": "Texas",
+  "bill_number": "HB1219",
+  "title": "Relating to unprofessional conduct by mental health providers who attempt to change the sexual orientation of a child.",
+  "summary": "Relating to unprofessional conduct by mental health providers who attempt to change the sexual orientation of a child.",
+  "status": "introduced",
+  "status_label": "Introduced",
+  "status_code": 1,
+  "categories": [
+    "education"
+  ],
+  "primary_category": "education",
+  "sentiment": "neutral",
+  "sentiment_label": "Neutral",
+  "relevant": true,
+  "level": "state",
+  "last_action_date": "",
+  "last_action": "",
+  "url": "https://legiscan.com/TX/bill/HB1219/2027",
+  "legiscan_url": "https://legiscan.com/TX/bill/HB1219/2027",
+  "state_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1219",
+  "sponsors": [
+    "Ana Hernandez (D) [Rep]"
+  ],
+  "introduced_date": "2026-11-18",
+  "session": "90th Legislature Regular Session",
+  "actions": [
+    {
+      "date": "2026-11-18",
+      "action": "Filed",
+      "chamber": "H"
+    }
+  ],
+  "votes": [],
+  "texts": [
+    {
+      "date": "2026-11-18",
+      "type": "Introduced",
+      "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01219I.htm",
+      "doc_id": 3466550
+    }
+  ],
+  "committee": [],
+  "subjects": [
+    "Mental Health & Substance Abuse",
+    "Minors",
+    "Minors--Health & Safety",
+    "Occupational Regulation",
+    "Occupational Regulation--Health Occupations",
+    "Occupational Regulation--Other Trades & Professions",
+    "GENDER IDENTITY & EXPRESSION",
+    "SEXUAL ORIENTATION"
+  ]
+}

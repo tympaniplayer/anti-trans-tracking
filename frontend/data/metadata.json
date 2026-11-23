@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-16T14:46:49.395219+00:00",
-  "total_bills": 688,
+  "last_updated": "2026-11-23T17:24:25.537657+00:00",
+  "total_bills": 691,
   "total_states": 47,
   "by_category": {
-    "other": 359,
+    "other": 361,
     "healthcare": 99,
-    "education": 104,
+    "education": 105,
     "definitions": 46,
     "bathrooms": 17,
     "sports": 38,
@@ -14,16 +14,16 @@
   },
   "by_status": {
     "signed_into_law": 65,
-    "introduced": 510,
+    "introduced": 513,
     "passed_one_chamber": 48,
     "dead": 53,
     "vetoed": 12
   },
   "by_level": {
-    "state": 616,
-    "federal": 72
+    "state": 617,
+    "federal": 74
   },
   "by_sentiment": {
-    "neutral": 688
+    "neutral": 691
   }
 }

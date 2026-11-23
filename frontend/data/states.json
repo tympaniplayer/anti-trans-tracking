@@ -37,19 +37,19 @@
   "US": {
     "state": "US",
     "state_name": "Federal",
-    "total": 72,
+    "total": 74,
     "by_category": {
-      "other": 47,
+      "other": 49,
       "healthcare": 10,
       "education": 8,
       "sports": 7
     },
     "by_status": {
-      "introduced": 71,
+      "introduced": 73,
       "passed_one_chamber": 1
     },
     "by_sentiment": {
-      "neutral": 72
+      "neutral": 74
     }
   },
   "NJ": {
@@ -276,16 +276,16 @@
   "TX": {
     "state": "TX",
     "state_name": "Texas",
-    "total": 8,
+    "total": 9,
     "by_category": {
       "other": 7,
-      "education": 1
+      "education": 2
     },
     "by_status": {
-      "introduced": 8
+      "introduced": 9
     },
     "by_sentiment": {
-      "neutral": 8
+      "neutral": 9
     }
   },
   "VT": {

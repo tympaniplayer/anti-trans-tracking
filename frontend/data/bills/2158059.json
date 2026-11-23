@@ -32,9 +32,22 @@
       "date": "2026-09-14",
       "action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
       "chamber": "A"
+    },
+    {
+      "date": "2026-11-16",
+      "action": "Reported and Referred to Assembly Housing Committee",
+      "chamber": "A"
     }
   ],
-  "votes": [],
+  "votes": [
+    {
+      "date": "2026-11-16",
+      "description": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+      "yea": 5,
+      "nay": 1,
+      "passed": 1
+    }
+  ],
   "texts": [
     {
       "date": "2026-09-15",
@@ -44,12 +57,12 @@
     }
   ],
   "committee": {
-    "committee_id": 3753,
+    "committee_id": 4192,
     "chamber": "A",
     "chamber_id": 69,
-    "name": "Science, Innovation and Technology"
+    "name": "Housing"
   },
   "subjects": [
-    "Science, Innovation and Technology"
+    "Housing"
   ]
 }
