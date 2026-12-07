@@ -377,7 +377,13 @@
       "Melanie Stansbury (D) [Rep]",
       "Robert Menendez (D) [Rep]",
       "Gwen Moore (D) [Rep]",
-      "Brad Sherman (D) [Rep]"
+      "Brad Sherman (D) [Rep]",
+      "Julia Brownley (D) [Rep]",
+      "Al Green (D) [Rep]",
+      "Ilhan Omar (D) [Rep]",
+      "Jimmy Panetta (D) [Rep]",
+      "Daniel Goldman (D) [Rep]",
+      "Jared Huffman (D) [Rep]"
     ],
     "introduced_date": "2026-11-20",
     "session": "119th Congress"
@@ -3759,7 +3765,8 @@
       "Ayanna Pressley (D) [Rep]",
       "Nancy Pelosi (D) [Rep]",
       "Bradley Schneider (D) [Rep]",
-      "Paul Tonko (D) [Rep]"
+      "Paul Tonko (D) [Rep]",
+      "Gabe Amo (D) [Rep]"
     ],
     "introduced_date": "2025-06-04",
     "session": "119th Congress"
@@ -9844,7 +9851,8 @@
       "Ron Johnson (R) [Sen]",
       "Josh Hawley (R) [Sen]",
       "Ted Budd (R) [Sen]",
-      "Bernie Moreno (R) [Sen]"
+      "Bernie Moreno (R) [Sen]",
+      "David McCormick (R) [Sen]"
     ],
     "introduced_date": "2025-02-04",
     "session": "119th Congress"
@@ -9970,7 +9978,7 @@
       "Glenn Grothman (R) [Rep]",
       "Ron Estes (R) [Rep]",
       "Russ Fulcher (R) [Rep]",
-      "Kevin Hern (R) [Rep]",
+      "Kevin Hern (R) [Sen]",
       "Rick Allen (R) [Rep]",
       "Blake Moore (R) [Rep]",
       "Julia Letlow (R) [Rep]",
@@ -18944,45 +18952,6 @@
     "session": "2025-2026 General Assembly"
   },
   {
-    "id": 2056290,
-    "state": "NH",
-    "state_name": "New Hampshire",
-    "bill_number": "HB1447",
-    "title": "Restricting the use of certain public and private facilities on the basis of sex and establishing that such restriction does not qualify as discrimination.",
-    "summary": "Restricting the use of certain public and private facilities on the basis of sex and establishing that such restriction does not qualify as discrimination.",
-    "status": "passed_one_chamber",
-    "status_label": "Engrossed",
-    "status_code": 2,
-    "categories": [
-      "bathrooms"
-    ],
-    "primary_category": "bathrooms",
-    "sentiment": "neutral",
-    "sentiment_label": "Neutral",
-    "relevant": true,
-    "level": "state",
-    "last_action_date": "",
-    "last_action": "",
-    "url": "https://legiscan.com/NH/bill/HB1447/2026",
-    "legiscan_url": "https://legiscan.com/NH/bill/HB1447/2026",
-    "state_url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2754&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB1447",
-    "sponsors": [
-      "Lisa Mazur (R) [Rep]",
-      "Sayra Devito (R) [Rep]",
-      "Juliet Harvey-Bolia (R) [Rep]",
-      "Diane Kelley (R) [Rep]",
-      "Lori Korzen (R) [Rep]",
-      "Melissa Litchfield (R) [Rep]",
-      "Linda McGrath (R) [Rep]",
-      "Mary Murphy (R) [Rep]",
-      "Katherine Prudhomme-O'Brien (R) [Rep]",
-      "Sherri Reinfurt (R) [Rep]",
-      "Victoria Sullivan (R) [Sen]"
-    ],
-    "introduced_date": "2026-03-17",
-    "session": "2026 Regular Session"
-  },
-  {
     "id": 1896081,
     "state": "SC",
     "state_name": "South Carolina",
@@ -19497,6 +19466,45 @@
       "Daniel Innis (R) [Sen]",
       "Victoria Sullivan (R) [Sen]",
       "Ruth Ward (R) [Sen]"
+    ],
+    "introduced_date": "2026-03-17",
+    "session": "2026 Regular Session"
+  },
+  {
+    "id": 2056290,
+    "state": "NH",
+    "state_name": "New Hampshire",
+    "bill_number": "HB1447",
+    "title": "Restricting the use of certain public and private facilities on the basis of sex and establishing that such restriction does not qualify as discrimination.",
+    "summary": "Restricting the use of certain public and private facilities on the basis of sex and establishing that such restriction does not qualify as discrimination.",
+    "status": "passed_one_chamber",
+    "status_label": "Engrossed",
+    "status_code": 2,
+    "categories": [
+      "bathrooms"
+    ],
+    "primary_category": "bathrooms",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/NH/bill/HB1447/2026",
+    "legiscan_url": "https://legiscan.com/NH/bill/HB1447/2026",
+    "state_url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=2754&sy=2026&sortoption=&txtsessionyear=2026&txtbillnumber=HB1447",
+    "sponsors": [
+      "Lisa Mazur (R) [Rep]",
+      "Sayra Devito (R) [Rep]",
+      "Juliet Harvey-Bolia (R) [Rep]",
+      "Diane Kelley (R) [Rep]",
+      "Lori Korzen (R) [Rep]",
+      "Melissa Litchfield (R) [Rep]",
+      "Linda McGrath (R) [Rep]",
+      "Mary Murphy (R) [Rep]",
+      "Katherine Prudhomme-O'Brien (R) [Rep]",
+      "Sherri Reinfurt (R) [Rep]",
+      "Victoria Sullivan (R) [Sen]"
     ],
     "introduced_date": "2026-03-17",
     "session": "2026 Regular Session"
@@ -21998,6 +22006,93 @@
     "session": "2026-2027 Regular Session"
   },
   {
+    "id": 2165438,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB410",
+    "title": "Prohibits discrimination based on sexual orientation, gender identity, or veteran status",
+    "summary": "Prohibits discrimination based on sexual orientation, gender identity, or veteran status",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "other"
+    ],
+    "primary_category": "other",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB410/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB410/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=336",
+    "sponsors": [
+      "Patty Lewis (D) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2165854,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB547",
+    "title": "Prohibits publicly funded schools from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+    "summary": "Prohibits publicly funded schools from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "education"
+    ],
+    "primary_category": "education",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB547/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB547/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=1001",
+    "sponsors": [
+      "Lori Rook (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2165866,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB548",
+    "title": "Prohibits public institutions of higher education from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+    "summary": "Prohibits public institutions of higher education from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "other"
+    ],
+    "primary_category": "other",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB548/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB548/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=1002",
+    "sponsors": [
+      "Lori Rook (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
     "id": 2120017,
     "state": "MI",
     "state_name": "Michigan",
@@ -22072,6 +22167,45 @@
     "session": "119th Congress"
   },
   {
+    "id": 1968119,
+    "state": "GA",
+    "state_name": "Georgia",
+    "bill_number": "SB167",
+    "title": "Commerce and Trade; private entities that employ certain AI systems to guard against discrimination caused by such systems; provide",
+    "summary": "A BILL to be entitled an Act to amend Title 10 of the Official Code of Georgia Annotated, relating to commerce and trade, so as to provide broadly for private entities that employ certain AI systems to guard against discrimination caused by such systems; to provide for a description of consequential decisions for which use of automated decision systems shall be regulated; to provide for exemptions; to provide for trade secret protections; to provide for rule making; to provide for certain disclosed records by developers and deployers to be exempt from open records requirements; to provide for enforcement by the Attorney General; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+    "status": "introduced",
+    "status_label": "Introduced",
+    "status_code": 1,
+    "categories": [
+      "religious_exemptions",
+      "definitions"
+    ],
+    "primary_category": "religious_exemptions",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/GA/bill/SB167/2025",
+    "legiscan_url": "https://legiscan.com/GA/bill/SB167/2025",
+    "state_url": "https://www.legis.ga.gov/legislation/70305",
+    "sponsors": [
+      "Nikki Merritt (D) [Sen]",
+      "Harold Jones (D) [Sen]",
+      "RaShaun Kemp (D) [Sen]",
+      "Nabilah Islam Parkes (D) [Sen]",
+      "Michael Rhett (D) [Sen]",
+      "Donzella James (D) [Sen]",
+      "Elena Parent (D) [Sen]",
+      "Kenya Wicks (D) [Sen]",
+      "Sally Harrell (D) [Sen]",
+      "Randal Mangham (D) [Sen]"
+    ],
+    "introduced_date": "2025-02-12",
+    "session": "2025-2026 Regular Session"
+  },
+  {
     "id": 2056153,
     "state": "US",
     "state_name": "Federal",
@@ -22128,45 +22262,6 @@
     ],
     "introduced_date": "2025-12-02",
     "session": "119th Congress"
-  },
-  {
-    "id": 1968119,
-    "state": "GA",
-    "state_name": "Georgia",
-    "bill_number": "SB167",
-    "title": "Commerce and Trade; private entities that employ certain AI systems to guard against discrimination caused by such systems; provide",
-    "summary": "A BILL to be entitled an Act to amend Title 10 of the Official Code of Georgia Annotated, relating to commerce and trade, so as to provide broadly for private entities that employ certain AI systems to guard against discrimination caused by such systems; to provide for a description of consequential decisions for which use of automated decision systems shall be regulated; to provide for exemptions; to provide for trade secret protections; to provide for rule making; to provide for certain disclosed records by developers and deployers to be exempt from open records requirements; to provide for enforcement by the Attorney General; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes.",
-    "status": "introduced",
-    "status_label": "Introduced",
-    "status_code": 1,
-    "categories": [
-      "religious_exemptions",
-      "definitions"
-    ],
-    "primary_category": "religious_exemptions",
-    "sentiment": "neutral",
-    "sentiment_label": "Neutral",
-    "relevant": true,
-    "level": "state",
-    "last_action_date": "",
-    "last_action": "",
-    "url": "https://legiscan.com/GA/bill/SB167/2025",
-    "legiscan_url": "https://legiscan.com/GA/bill/SB167/2025",
-    "state_url": "https://www.legis.ga.gov/legislation/70305",
-    "sponsors": [
-      "Nikki Merritt (D) [Sen]",
-      "Harold Jones (D) [Sen]",
-      "RaShaun Kemp (D) [Sen]",
-      "Nabilah Islam Parkes (D) [Sen]",
-      "Michael Rhett (D) [Sen]",
-      "Donzella James (D) [Sen]",
-      "Elena Parent (D) [Sen]",
-      "Kenya Wicks (D) [Sen]",
-      "Sally Harrell (D) [Sen]",
-      "Randal Mangham (D) [Sen]"
-    ],
-    "introduced_date": "2025-02-12",
-    "session": "2025-2026 Regular Session"
   },
   {
     "id": 2089190,
@@ -22815,6 +22910,35 @@
     "session": "2026 Regular Session"
   },
   {
+    "id": 2165462,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB5",
+    "title": "Modifies provisions relating to gender transition",
+    "summary": "Modifies provisions relating to gender transition",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "other"
+    ],
+    "primary_category": "other",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB5/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB5/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=248",
+    "sponsors": [
+      "Mike Moon (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
     "id": 2055927,
     "state": "MO",
     "state_name": "Missouri",
@@ -23064,6 +23188,151 @@
     ],
     "introduced_date": "2026-01-07",
     "session": "2026 Regular Session"
+  },
+  {
+    "id": 2164795,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "HB143",
+    "title": "Modifies provisions relating to gender transition procedures",
+    "summary": "Modifies provisions relating to gender transition procedures",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "healthcare"
+    ],
+    "primary_category": "healthcare",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/HB143/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/HB143/2027",
+    "state_url": "https://house.mo.gov/Bill.aspx?bill=HB143&year=2027&code=R",
+    "sponsors": [
+      "Burt Whaley (R) [Rep]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2164920,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "HB134",
+    "title": "Modifies provisions relating to gender transition procedures",
+    "summary": "Modifies provisions relating to gender transition procedures",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "healthcare"
+    ],
+    "primary_category": "healthcare",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/HB134/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/HB134/2027",
+    "state_url": "https://house.mo.gov/Bill.aspx?bill=HB134&year=2027&code=R",
+    "sponsors": [
+      "Jamie Gragg (R) [Rep]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2164996,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "HB262",
+    "title": "Modifies provisions relating to gender transition procedures",
+    "summary": "Modifies provisions relating to gender transition procedures",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "healthcare"
+    ],
+    "primary_category": "healthcare",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/HB262/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/HB262/2027",
+    "state_url": "https://house.mo.gov/Bill.aspx?bill=HB262&year=2027&code=R",
+    "sponsors": [
+      "John Martin (R) [Rep]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2165351,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "HB96",
+    "title": "Modifies provisions relating to gender transition procedures",
+    "summary": "Modifies provisions relating to gender transition procedures",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "healthcare"
+    ],
+    "primary_category": "healthcare",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/HB96/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/HB96/2027",
+    "state_url": "https://house.mo.gov/Bill.aspx?bill=HB96&year=2027&code=R",
+    "sponsors": [
+      "Brian Seitz (R) [Rep]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
+    "id": 2165663,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB41",
+    "title": "Removes the expiration date on certain provisions relating to gender transition",
+    "summary": "Removes the expiration date on certain provisions relating to gender transition",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "other"
+    ],
+    "primary_category": "other",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB41/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB41/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=500",
+    "sponsors": [
+      "Brad Hudson (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
   },
   {
     "id": 2057575,
@@ -24077,6 +24346,35 @@
     "session": "2026 Regular Session"
   },
   {
+    "id": 2165201,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB178",
+    "title": "Removes the expiration date on certain provisions relating to gender transition",
+    "summary": "Removes the expiration date on certain provisions relating to gender transition",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "other"
+    ],
+    "primary_category": "other",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB178/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB178/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=375",
+    "sponsors": [
+      "Rick Brattin (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
     "id": 2080411,
     "state": "OK",
     "state_name": "Oklahoma",
@@ -24602,6 +24900,35 @@
     "session": "2026 Regular Session"
   },
   {
+    "id": 2165357,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB267",
+    "title": "Establishes a cause of action against business for violations of privacy in changing facilities or restrooms",
+    "summary": "Establishes a cause of action against business for violations of privacy in changing facilities or restrooms",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "bathrooms"
+    ],
+    "primary_category": "bathrooms",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB267/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB267/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=152",
+    "sponsors": [
+      "Nick Schroer (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
+  },
+  {
     "id": 2080057,
     "state": "SC",
     "state_name": "South Carolina",
@@ -24805,6 +25132,37 @@
     ],
     "introduced_date": "2026-01-14",
     "session": "2026 Regular Session"
+  },
+  {
+    "id": 2165697,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB96",
+    "title": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+    "summary": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "sports",
+      "education",
+      "definitions"
+    ],
+    "primary_category": "sports",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB96/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB96/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=250",
+    "sponsors": [
+      "Mike Moon (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
   },
   {
     "id": 2085784,
@@ -26057,6 +26415,37 @@
     ],
     "introduced_date": "2026-03-30",
     "session": "2026 Regular Session"
+  },
+  {
+    "id": 2165318,
+    "state": "MO",
+    "state_name": "Missouri",
+    "bill_number": "SB213",
+    "title": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+    "summary": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+    "status": "unknown",
+    "status_label": "N/A",
+    "status_code": 0,
+    "categories": [
+      "sports",
+      "education",
+      "definitions"
+    ],
+    "primary_category": "sports",
+    "sentiment": "neutral",
+    "sentiment_label": "Neutral",
+    "relevant": true,
+    "level": "state",
+    "last_action_date": "",
+    "last_action": "",
+    "url": "https://legiscan.com/MO/bill/SB213/2027",
+    "legiscan_url": "https://legiscan.com/MO/bill/SB213/2027",
+    "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=506",
+    "sponsors": [
+      "Brad Hudson (R) [Sen]"
+    ],
+    "introduced_date": null,
+    "session": "2027 Regular Session"
   },
   {
     "id": 2116463,

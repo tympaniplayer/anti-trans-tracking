@@ -1,0 +1,47 @@
+{
+  "id": 2165351,
+  "state": "MO",
+  "state_name": "Missouri",
+  "bill_number": "HB96",
+  "title": "Modifies provisions relating to gender transition procedures",
+  "summary": "Modifies provisions relating to gender transition procedures",
+  "status": "unknown",
+  "status_label": "N/A",
+  "status_code": 0,
+  "categories": [
+    "healthcare"
+  ],
+  "primary_category": "healthcare",
+  "sentiment": "neutral",
+  "sentiment_label": "Neutral",
+  "relevant": true,
+  "level": "state",
+  "last_action_date": "",
+  "last_action": "",
+  "url": "https://legiscan.com/MO/bill/HB96/2027",
+  "legiscan_url": "https://legiscan.com/MO/bill/HB96/2027",
+  "state_url": "https://house.mo.gov/Bill.aspx?bill=HB96&year=2027&code=R",
+  "sponsors": [
+    "Brian Seitz (R) [Rep]"
+  ],
+  "introduced_date": null,
+  "session": "2027 Regular Session",
+  "actions": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled (H)",
+      "chamber": "H"
+    }
+  ],
+  "votes": [],
+  "texts": [
+    {
+      "date": "2026-12-01",
+      "type": "Introduced",
+      "url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0219H.01I.pdf",
+      "doc_id": 3468188
+    }
+  ],
+  "committee": [],
+  "subjects": []
+}

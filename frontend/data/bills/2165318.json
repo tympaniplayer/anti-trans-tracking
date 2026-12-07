@@ -1,0 +1,42 @@
+{
+  "id": 2165318,
+  "state": "MO",
+  "state_name": "Missouri",
+  "bill_number": "SB213",
+  "title": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+  "summary": "Repeals the 2027 expiration of a provision of law prohibiting students from participating on an athletic team that is designated for the opposite biological sex",
+  "status": "unknown",
+  "status_label": "N/A",
+  "status_code": 0,
+  "categories": [
+    "sports",
+    "education",
+    "definitions"
+  ],
+  "primary_category": "sports",
+  "sentiment": "neutral",
+  "sentiment_label": "Neutral",
+  "relevant": true,
+  "level": "state",
+  "last_action_date": "",
+  "last_action": "",
+  "url": "https://legiscan.com/MO/bill/SB213/2027",
+  "legiscan_url": "https://legiscan.com/MO/bill/SB213/2027",
+  "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=506",
+  "sponsors": [
+    "Brad Hudson (R) [Sen]"
+  ],
+  "introduced_date": null,
+  "session": "2027 Regular Session",
+  "actions": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S"
+    }
+  ],
+  "votes": [],
+  "texts": [],
+  "committee": [],
+  "subjects": []
+}

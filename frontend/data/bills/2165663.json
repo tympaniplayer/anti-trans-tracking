@@ -1,0 +1,47 @@
+{
+  "id": 2165663,
+  "state": "MO",
+  "state_name": "Missouri",
+  "bill_number": "SB41",
+  "title": "Removes the expiration date on certain provisions relating to gender transition",
+  "summary": "Removes the expiration date on certain provisions relating to gender transition",
+  "status": "unknown",
+  "status_label": "N/A",
+  "status_code": 0,
+  "categories": [
+    "other"
+  ],
+  "primary_category": "other",
+  "sentiment": "neutral",
+  "sentiment_label": "Neutral",
+  "relevant": true,
+  "level": "state",
+  "last_action_date": "",
+  "last_action": "",
+  "url": "https://legiscan.com/MO/bill/SB41/2027",
+  "legiscan_url": "https://legiscan.com/MO/bill/SB41/2027",
+  "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=500",
+  "sponsors": [
+    "Brad Hudson (R) [Sen]"
+  ],
+  "introduced_date": null,
+  "session": "2027 Regular Session",
+  "actions": [
+    {
+      "date": "2026-12-01",
+      "action": "Prefiled",
+      "chamber": "S"
+    }
+  ],
+  "votes": [],
+  "texts": [
+    {
+      "date": "2026-12-03",
+      "type": "Introduced",
+      "url": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB41.pdf",
+      "doc_id": 3468991
+    }
+  ],
+  "committee": [],
+  "subjects": []
+}

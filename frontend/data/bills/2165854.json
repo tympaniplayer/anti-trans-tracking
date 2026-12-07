@@ -1,0 +1,40 @@
+{
+  "id": 2165854,
+  "state": "MO",
+  "state_name": "Missouri",
+  "bill_number": "SB547",
+  "title": "Prohibits publicly funded schools from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+  "summary": "Prohibits publicly funded schools from certain practices involving diversity, equity, and inclusion and sexual orientation and gender identity",
+  "status": "unknown",
+  "status_label": "N/A",
+  "status_code": 0,
+  "categories": [
+    "education"
+  ],
+  "primary_category": "education",
+  "sentiment": "neutral",
+  "sentiment_label": "Neutral",
+  "relevant": true,
+  "level": "state",
+  "last_action_date": "",
+  "last_action": "",
+  "url": "https://legiscan.com/MO/bill/SB547/2027",
+  "legiscan_url": "https://legiscan.com/MO/bill/SB547/2027",
+  "state_url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2027&billid=1001",
+  "sponsors": [
+    "Lori Rook (R) [Sen]"
+  ],
+  "introduced_date": null,
+  "session": "2027 Regular Session",
+  "actions": [
+    {
+      "date": "2026-12-02",
+      "action": "Prefiled",
+      "chamber": "S"
+    }
+  ],
+  "votes": [],
+  "texts": [],
+  "committee": [],
+  "subjects": []
+}
